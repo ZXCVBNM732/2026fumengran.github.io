@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="stylesheet" href="./reset.min.css">
+    <style>
+        footer{
+            text-align: center;
+            padding: 40px 0;
+            color: #999;
+            font-size: 14px;
+            margin-top: 40px;
+            border-top: 1px solid #eee;
+        }
+
+          .category-menu {
+            width: 200px;
+            background-color: rgba(0, 0, 0, 0.6);
+              border-radius: 8px;
+            padding: 10px 0;
+            flex-shrink: 0;
+          }
+
+          .category-menu li{
+              padding: 12px 20px;
+              color: #fff;
+              font-size: 14px;
+              cursor: pointer;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              transition: background 0.2s;
+          }
+          .category-menu li:hover{
+            background-color: var(--main-color);
+          }
+
+          .main-banner{
+            flex-grow:1;
+            background: linear-gradient(135deg, #e0e5ec 0%, #f4f7f6 100%);
+            border-radius: 8px;
+              display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 60px;
+            position: relative;
+            overflow: hidden;
+          }
+
+          .main-banner h2{
+            font-size: 40px;
+            color:#333;
+            margin-bottom: 10px;
+          }
+
+          .main-banner button{
+            width: 140px;
+            padding:12px 0;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+          }
+
+          .main-banner button:hover{
+            background-color: #333;
+          }
+    </style>
+</head>
+<body>
+    
+    <!--顶部导航栏-->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">图片</h1>
+            <div class="search-box">
+                <input type="text" placeholder="请输入搜索关键词">
+                <button>搜索</button>
+            </div>
+            <div class="user-center">
+                <a href="" style="color: #333;text-decoration: none;margin-left: 20px;">我的订单</a>
+                <a href="#" style="color: #333; text-decoration: none; margin-left: 20px;">购物车(0)</a >
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="top-section">
+            <ul class="category-menu">
+                <li>兰沙词 <span>></span></li>
+                <li>兰难世 <span>></span></li>
+                <li>兰营都 <span>></span></li>
+                <li>兰耶师 <span>></span></li>
+                <li>兰卑浮 <span>></span></li>
+                <li>兰沙恭 <span>></span></li>
+                <li>兰玛尼 <span>></span></li>
+                <li>兰拉迦 <span>></span></li>
+            </ul>
+
+            <div class="main-banner">
+                   <h2>REDMI Clip Neo</h2>
+                <p>打南边来了个兰拉娜，兰拉娜练着兰迦拉梨。打北边来了个那莅拉娜，那莅拉娜捧着帕蒂沙兰捧着帕蒂沙兰的那莅拉娜想带练练着兰迦拉梨的兰拉娜想带捧着帕蒂沙兰的那菈拉娜去桓那兰那。那菈拉娜拗不过兰拉娜,和兰拉娜去桓那兰那见到了叫兰罗摩的兰那罗</p >
+                <button>立即查看</button>
+            </div>
+        </section>
+
+         <div class="section-title" style="font-size: 20px; font-weight: bold; margin-bottom: 15px;">我喜欢</div>
+        
+         <div class="product-grid">
+    
+            <div class="product-card">
+                <a href="./afaeeb437f0e07f728e5ad8e13542c7d.bmp">
+                     <img src="./afaeeb437f0e07f728e5ad8e13542c7d.bmp"alt="商品1">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">竹隐居</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+               <a href="./fb13dabbba5f78b417f7555aa65700ca.png">
+                     <img src="./fb13dabbba5f78b417f7555aa65700ca.png"alt="商品2">
+               </a>
+                <div class="product-info">
+                    <h3 class="product-title">箫</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+             <div class="product-card">
+                <a href="./4d7c8b4f24483203bf23a4095bb2f8c0.png">
+                      <img src="./4d7c8b4f24483203bf23a4095bb2f8c0.png"alt="商品3">
+                </a>"
+                <div class="product-info">
+                    <h3 class="product-title">书房</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="./b51fbc628bd20840f2ac14b29fa46e30.png">
+                     <img src="./b51fbc628bd20840f2ac14b29fa46e30.png"alt="商品4">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">劲装</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./99a6157c8e088fefea4204cd8b09cecd.png"></a>
+                     <img src="./99a6157c8e088fefea4204cd8b09cecd.png"alt="商品5">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">画卷</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./651fb1cdf3da012c1104449fe10f4dbe.png">
+                     <img src="./651fb1cdf3da012c1104449fe10f4dbe.png"alt="商品6">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">鲛人</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <a href="./26975d0127fb6e9d2630bcea120e64a4.png">
+                     <img src="./26975d0127fb6e9d2630bcea120e64a4.png"alt="商品7">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">春和</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./b2aee96cb4844cf9396e921caf91c711.png">
+                     <img src="./b2aee96cb4844cf9396e921caf91c711.png"alt="商品8">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">春秋</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./ae1c1de32a411fb10bad9f107736ecd2.png">
+                     <img src="./ae1c1de32a411fb10bad9f107736ecd2.png"alt="商品9">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">渺渺</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+           <div class="product-card">
+                 <a href="./b5a93de16a7e59677fbeb89773c88617.png">
+                     <img src="./b5a93de16a7e59677fbeb89773c88617.png"alt="商品9">
+                 </a>
+                <div class="product-info">
+                    <h3 class="product-title">水墨</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./7f8964482f063a4da35954095534d2e5.png">
+                     <img src="./7f8964482f063a4da35954095534d2e5.png"alt="商品9">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">幕遮</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <a href="./4eb030ae2019b59cd872f24283834564.png">
+                <img src="./4eb030ae2019b59cd872f24283834564.png"alt="商品9">
+                </a>
+                <div class="product-info">
+                    <h3 class="product-title">夏荷</h3>
+                    <div class="product-price">
+                        <span class="symbol">￥</span>
+                        <span class="price">1999.00</span>
+                    </div>
+                    <div class="product-sales">已售0件</div>
+                </div>
+            </div>
+    <main class="container main-content">
+
+        
+        </div>
+    </main>
+
+    <footer>
+        <p>此网站仅供期末作业使用 如有侵权请联系我  不要告我</p>
+    </footer>
+</body>
+</html>
